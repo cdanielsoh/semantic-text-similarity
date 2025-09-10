@@ -1,0 +1,15 @@
+venv
+.venv
+
+.env
+.claude
+
+__pycache__/
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+.next/

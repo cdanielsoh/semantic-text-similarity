@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+boto3
+sentence-transformers
+PyPDF2
+pdfplumber
+python-dotenv
+pydantic
+httpx
+numpy
+scikit-learn
+strands-agents>=0.1.0
